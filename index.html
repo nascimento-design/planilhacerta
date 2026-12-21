@@ -4,7 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="BKx9DksedARu9XQw4bBlbV0KKuebF38ZR9z8ZR0mlwc" />
-<title>Planilha Certa – E-books de Excel para Organizar sua Vida e seu Negócio</title>
+<title>Planilha Certa – Excel com Copilot, Dashboards e e-books práticos</title>
+<meta name="description" content="E-books práticos de Excel em português: trilogia Excel com Copilot, Dashboards Profissionais e guias para organizar trabalho, vendas, estoque e finanças. Disponíveis na Amazon e no Kindle Unlimited.">
+<link rel="canonical" href="https://nascimento-design.github.io/planilhacerta/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Planilha Certa">
+<meta property="og:title" content="Planilha Certa – Excel com Copilot e Dashboards">
+<meta property="og:description" content="Guias práticos de Excel em português, com destaque para a trilogia Excel com Copilot e Dashboards Profissionais.">
+<meta property="og:url" content="https://nascimento-design.github.io/planilhacerta/">
+<meta property="og:image" content="https://nascimento-design.github.io/planilhacerta/imagens/copilot-vol1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planilha Certa – Excel com Copilot e Dashboards">
+<meta name="twitter:description" content="E-books práticos de Excel em português, disponíveis na Amazon e no Kindle Unlimited.">
+<meta name="twitter:image" content="https://nascimento-design.github.io/planilhacerta/imagens/copilot-vol1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -906,19 +919,82 @@
 
   .hero-content { animation: fadeUp 0.6s ease both; }
   .hero-visual { animation: fadeUp 0.6s ease 0.2s both; }
+
+  /* ====== REVISÃO V2: foco, prova real e acessibilidade ====== */
+  :focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:4px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .hero-proof{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;color:rgba(255,255,255,.86);font-size:.9rem}
+  .hero-proof strong{color:var(--amarelo)}
+  .hero-note{margin-top:14px;font-size:.86rem;color:rgba(255,255,255,.72);max-width:500px;line-height:1.55}
+  .books-grid{max-width:420px}
+  .ebooks-grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));max-width:1180px}
+  .ebook-card{position:relative;scroll-margin-top:96px}
+  .ebook-cover{height:330px}
+  .ebook-cover-img{height:100%!important;aspect-ratio:auto;object-position:center 18%}
+  .ebook-badges{display:none}
+  .ebook-body{padding:20px}
+  .card-ribbon{position:absolute;top:14px;left:14px;z-index:2;background:var(--amarelo);color:var(--verde-escuro);font-size:.72rem;font-weight:900;letter-spacing:.4px;text-transform:uppercase;padding:6px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .ebook-card.destaque{border:2px solid var(--amarelo);box-shadow:0 10px 34px rgba(13,61,43,.16)}
+  .ebook-card:target,.ebook-card.destino-guia{outline:4px solid var(--amarelo);outline-offset:4px;box-shadow:0 14px 42px rgba(13,61,43,.24)}
+  .autor{padding:0;max-width:1100px}.autor-foto{align-self:center;height:auto;width:280px;max-width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:4px solid var(--amarelo);box-shadow:0 16px 42px rgba(0,0,0,.32);display:block}
+  .autor-nome{font-family:'Barlow Condensed',sans-serif;font-size:2rem;font-weight:900;text-transform:uppercase;line-height:1.1;margin-bottom:14px}
+  .autor-content p+p{margin-top:12px}
+  .autor-selos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+  .autor-selo{background:rgba(255,255,255,.08);border:1px solid rgba(245,197,24,.35);border-radius:12px;padding:14px 10px;text-align:center}
+  .autor-selo strong{display:block;color:var(--amarelo);font-family:'Barlow Condensed',sans-serif;font-size:1.55rem;line-height:1}
+  .autor-selo span{display:block;margin-top:5px;color:rgba(255,255,255,.82);font-size:.78rem;line-height:1.35}
+  .faq-question{width:100%;background:none;border:0;text-align:left;font:inherit;padding:0;gap:16px}
+  .faq-question:focus-visible{outline-color:var(--verde-claro)}
+  @media(max-width:768px){
+    .hero{padding-top:34px;gap:24px}
+    .hero h1{font-size:2.15rem;margin-bottom:14px}
+    .hero p{font-size:1rem;line-height:1.55;margin-bottom:22px}
+    .hero-badge{margin-bottom:12px}
+    .hero-proof{margin-top:18px}
+    .card-ribbon{font-size:.64rem;top:10px;left:10px}
+    .hero p{margin-left:auto;margin-right:auto}
+    .hero-proof,.hero-note{justify-content:center;margin-left:auto;margin-right:auto}
+    .hero-visual{display:flex;width:100%}
+    .books-grid{grid-template-columns:repeat(2,minmax(0,132px));justify-content:center;max-width:284px}
+    .book-thumb.hero-extra{display:none}
+    .autor{gap:28px}
+    .autor-foto{width:min(250px,78vw);margin:0 auto}
+    .autor-selos{grid-template-columns:1fr;max-width:340px;margin-left:auto;margin-right:auto}
+    .ebook-cover{height:300px}
+  }
+
+  /* ====== REVISÃO V2.1: menu mobile, capas inteiras e formulário confiável ====== */
+  .nav-toggle{display:none;background:transparent;border:2px solid rgba(255,255,255,.55);color:#fff;border-radius:8px;padding:8px 12px;font:700 .95rem 'Lato',sans-serif;cursor:pointer}
+  .nav-toggle:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+  .ml-form-error{display:none;margin-top:12px;padding:11px 12px;border:1px solid #f2b8b5;border-radius:8px;background:#fff1f0;color:#8b1e1e;font-size:.88rem;line-height:1.45;text-align:left}
+  .ml-form-error:not([hidden]){display:block}
+  .ebook-cover{height:auto;aspect-ratio:4/5;background:radial-gradient(circle at 50% 35%,#1e7a4a 0%,var(--verde-escuro) 72%)}
+  .ebook-cover-img{width:100%;height:100%!important;aspect-ratio:auto;object-fit:contain;object-position:center}
+  .ebook-card:hover .ebook-cover-img{transform:none}
+  @media(max-width:768px){
+    nav{flex-wrap:wrap;gap:10px}
+    .nav-toggle{display:inline-flex;align-items:center;gap:8px;margin-left:auto}
+    nav ul{display:none;width:100%;flex-direction:column;gap:0;padding:8px 0 4px;border-top:1px solid rgba(255,255,255,.22)}
+    nav.menu-open ul{display:flex}
+    nav ul li{width:100%}
+    nav ul a{display:block;padding:11px 4px}
+    nav ul .nav-cta{display:inline-block;margin:6px 0 8px;padding:10px 18px}
+    .ebook-cover{height:auto;aspect-ratio:4/5}
+  }
 </style>
 </head>
 <body>
 
 <!-- TOPBAR -->
 <div class="topbar">
-  📥 Baixe sua planilha gratuita agora — sem cartão, sem compromisso
+  Excel prático em português · Planilhas gratuitas para começar
 </div>
 
 <!-- NAV -->
 <nav>
   <a href="#" class="logo">Planilha<span>Certa</span></a>
-  <ul>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação"><span aria-hidden="true">☰</span> Menu</button>
+  <ul id="nav-menu">
     <li><a href="#gratuito">Grátis</a></li>
     <li><a href="#ebooks">E-books</a></li>
     <li><a href="#autor">Autor</a></li>
@@ -930,76 +1006,69 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-content">
-    <span class="hero-badge">📊 Excel na prática</span>
-    <h1>Organize sua vida e seu negócio com <em>Excel de verdade</em></h1>
-    <p>E-books práticos e planilhas prontas para iniciantes, vendedores, MEI e quem quer resultados sem complicação.</p>
+    <span class="hero-badge">Copilot + Dashboards no Excel</span>
+    <h1>Use IA e dashboards para trabalhar melhor no <em>Excel</em></h1>
+    <p>Comece pelos títulos mais procurados do Planilha Certa: a trilogia <strong>Excel com Copilot</strong> e <strong>Dashboards Profissionais</strong>. Guias diretos, em português claro, para aplicar no trabalho e no negócio.</p>
     <div class="hero-btns">
-      <a href="#gratuito" class="btn-primary">📥 Baixar Planilha Grátis</a>
-      <a href="#ebooks" class="btn-secondary">Ver E-books</a>
+      <a href="#livro-copilot1" class="btn-primary">Começar pelo Copilot Vol. 1</a>
+      <a href="#gratuito" class="btn-secondary">Baixar planilha grátis</a>
     </div>
+    <div class="hero-proof" aria-label="Prova real do catálogo">
+      <span><strong>9</strong> e-books publicados</span>
+      <span><strong>+50</strong> pedidos na Amazon</span>
+    </div>
+    <p class="hero-note">O catálogo também tem títulos para iniciantes, finanças pessoais, estoque, vendas e MEI. Prefere experimentar antes? As planilhas gratuitas de controle financeiro e de vendas continuam disponíveis logo abaixo.</p>
   </div>
   <div class="hero-visual">
     <div class="books-grid">
-      <a href="https://www.amazon.com.br/dp/B0GXSV7RXF" target="_blank" class="book-thumb featured">
-        <img src="imagens/copilot-vol1.jpg" width="600" height="900" alt="Capa e-book">
+      <a href="https://www.amazon.com.br/dp/B0GXSV7RXF" target="_blank" rel="noopener" class="book-thumb featured">
+        <img src="imagens/copilot-vol1.jpg" width="600" height="900" alt="Capa do e-book Excel com Copilot Vol. 1">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GX33KDMS" target="_blank" class="book-thumb featured">
-        <img src="imagens/copilot-vol2.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GX33KDMS" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/copilot-vol2.jpg" width="600" height="900" alt="Capa do e-book Excel com Copilot Vol. 2">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GZGS7D8S" target="_blank" class="book-thumb featured">
-        <img src="imagens/copilot-vol3.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GZGS7D8S" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/copilot-vol3.jpg" width="600" height="900" alt="Capa do e-book Excel com Copilot Vol. 3">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GX2YBRPC" target="_blank" class="book-thumb featured">
-        <img src="imagens/dashboards.jpg?v=2" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GX2YBRPC" target="_blank" rel="noopener" class="book-thumb featured">
+        <img src="imagens/dashboards.jpg?v=2" width="600" height="900" alt="Capa do e-book Dashboards Profissionais no Excel">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GWS5BFFV" target="_blank" class="book-thumb featured">
-        <img src="imagens/estoque.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GWS5BFFV" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/estoque.jpg" width="600" height="900" alt="Capa do e-book Controle de Estoque no Excel">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GX32HX5R" target="_blank" class="book-thumb featured">
-        <img src="imagens/financeiro.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GX32HX5R" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/financeiro.jpg" width="600" height="900" alt="Capa do e-book Controle Financeiro Pessoal no Excel">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GTS2GCPN" target="_blank" class="book-thumb featured">
-        <img src="imagens/iniciantes.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GTS2GCPN" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/iniciantes.jpg" width="600" height="900" alt="Capa do e-book Excel para Iniciantes">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GX395KN3" target="_blank" class="book-thumb featured">
-        <img src="imagens/mei.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GX395KN3" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/mei.jpg" width="600" height="900" alt="Capa do e-book Excel para MEI">
       </a>
-<a href="https://www.amazon.com.br/dp/B0GX316LL5" target="_blank" class="book-thumb featured">
-        <img src="imagens/vendas.jpg" width="600" height="900" alt="Capa e-book">
+<a href="https://www.amazon.com.br/dp/B0GX316LL5" target="_blank" rel="noopener" class="book-thumb hero-extra">
+        <img src="imagens/vendas.jpg" width="600" height="900" alt="Capa do e-book Controle de Vendas no Excel">
       </a>
     </div>
-    <p style="font-size:0.78rem; color:rgba(255,255,255,0.5); text-align:center;">📖 Todos disponíveis no Kindle Unlimited</p>
+    <p style="font-size:0.78rem; color:rgba(255,255,255,0.65); text-align:center;">Todos disponíveis no Kindle Unlimited</p>
   </div>
 </section>
 
 <!-- NUMBERS -->
-<div class="trust-bar">
-  <div class="trust-item">
-    <span class="trust-icon">📖</span>
-    <span class="trust-text">Disponível no <strong>Kindle Unlimited</strong></span>
-  </div>
+<div class="trust-bar" aria-label="Características do Planilha Certa">
+  <div class="trust-item"><span class="trust-icon">📊</span><span class="trust-text">Excel prático, <strong>passo a passo</strong></span></div>
   <div class="trust-sep">·</div>
-  <div class="trust-item">
-    <span class="trust-icon">🇧🇷</span>
-    <span class="trust-text">100% em <strong>português</strong></span>
-  </div>
+  <div class="trust-item"><span class="trust-icon">🇧🇷</span><span class="trust-text">Conteúdo em <strong>português claro</strong></span></div>
   <div class="trust-sep">·</div>
-  <div class="trust-item">
-    <span class="trust-icon">📊</span>
-    <span class="trust-text">Planilhas <strong>prontas para usar</strong></span>
-  </div>
+  <div class="trust-item"><span class="trust-icon">📥</span><span class="trust-text">Planilhas gratuitas <strong>prontas para usar</strong></span></div>
   <div class="trust-sep">·</div>
-  <div class="trust-item">
-    <span class="trust-icon">⚡</span>
-    <span class="trust-text">Do <strong>zero ao resultado</strong> em horas</span>
-  </div>
+  <div class="trust-item"><span class="trust-icon">📖</span><span class="trust-text">E-books na Amazon e no <strong>Kindle Unlimited</strong></span></div>
 </div>
 
 <!-- ISCA DIGITAL -->
 <section class="isca" id="gratuito">
-  <span class="section-label">🎁 Presente para você</span>
-  <h2 class="section-title">Comece agora — de graça</h2>
-  <p class="section-sub">Escolha uma das planilhas prontas, baixe agora mesmo e já comece a organizar sua vida financeira ou seus resultados de vendas hoje.</p>
+  <span class="section-label">🎁 Para experimentar</span>
+  <h2 class="section-title">Baixe uma planilha gratuita</h2>
+  <p class="section-sub">Duas planilhas prontas para usar: controle financeiro mensal e controle de vendas. Elas são o ponto de partida gratuito; os e-books aprofundam cada tema e apresentam outros caminhos, como Copilot e dashboards.</p>
 
   <div class="isca-cards">
     <!-- Card 1 -->
@@ -1033,22 +1102,24 @@
 </section>
 
 <!-- MODAL FINANCEIRO -->
-<div class="ml-modal-overlay" id="modal-financeiro">
+<div class="ml-modal-overlay" id="modal-financeiro" role="dialog" aria-modal="true" aria-labelledby="modal-financeiro-titulo">
   <div class="ml-modal-box">
-    <button class="ml-modal-close" onclick="fecharModal('financeiro')">✕</button>
+    <button type="button" class="ml-modal-close" aria-label="Fechar janela da planilha de controle financeiro" onclick="fecharModal('financeiro')">✕</button>
     <div class="ml-modal-header">
       <span class="modal-emoji" style="font-size:2rem;">💰</span>
-      <h3>Controle Financeiro Grátis</h3>
+      <h3 id="modal-financeiro-titulo">Controle Financeiro Grátis</h3>
       <p>Digite seu e-mail e receba a planilha agora mesmo.</p>
     </div>
     <div id="form-fin-wrap">
       <form id="form-fin" onsubmit="enviarML(event,'financeiro')">
-        <input type="email" id="email-fin" placeholder="Seu melhor e-mail" required
+        <label class="sr-only" for="email-fin">Seu e-mail para receber a planilha de controle financeiro</label>
+        <input type="email" id="email-fin" name="email" autocomplete="email" placeholder="Seu melhor e-mail" required
           style="width:100%;padding:13px 16px;border:2px solid #ddd;border-radius:8px;font-size:0.95rem;margin-bottom:12px;box-sizing:border-box;font-family:'Lato',sans-serif;transition:border-color 0.2s;">
         <button type="submit" id="btn-fin"
           style="width:100%;background:#0d3d2b;color:#fff;padding:14px;border:none;border-radius:8px;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:900;cursor:pointer;letter-spacing:0.5px;transition:background 0.2s;">
           QUERO MINHA PLANILHA GRÁTIS →
         </button>
+        <p class="ml-form-error" id="error-fin" role="alert" aria-live="assertive" hidden></p>
       </form>
       <p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p>
     </div>
@@ -1061,22 +1132,24 @@
 </div>
 
 <!-- MODAL VENDAS -->
-<div class="ml-modal-overlay" id="modal-vendas">
+<div class="ml-modal-overlay" id="modal-vendas" role="dialog" aria-modal="true" aria-labelledby="modal-vendas-titulo">
   <div class="ml-modal-box">
-    <button class="ml-modal-close" onclick="fecharModal('vendas')">✕</button>
+    <button type="button" class="ml-modal-close" aria-label="Fechar janela da planilha de controle de vendas" onclick="fecharModal('vendas')">✕</button>
     <div class="ml-modal-header">
       <span class="modal-emoji" style="font-size:2rem;">📈</span>
-      <h3>Controle de Vendas Grátis</h3>
+      <h3 id="modal-vendas-titulo">Controle de Vendas Grátis</h3>
       <p>Digite seu e-mail e receba a planilha agora mesmo.</p>
     </div>
     <div id="form-vend-wrap">
       <form id="form-vend" onsubmit="enviarML(event,'vendas')">
-        <input type="email" id="email-vend" placeholder="Seu melhor e-mail" required
+        <label class="sr-only" for="email-vend">Seu e-mail para receber a planilha de controle de vendas</label>
+        <input type="email" id="email-vend" name="email" autocomplete="email" placeholder="Seu melhor e-mail" required
           style="width:100%;padding:13px 16px;border:2px solid #ddd;border-radius:8px;font-size:0.95rem;margin-bottom:12px;box-sizing:border-box;font-family:'Lato',sans-serif;transition:border-color 0.2s;">
         <button type="submit" id="btn-vend"
           style="width:100%;background:#0d3d2b;color:#fff;padding:14px;border:none;border-radius:8px;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:900;cursor:pointer;letter-spacing:0.5px;transition:background 0.2s;">
           QUERO MINHA PLANILHA GRÁTIS →
         </button>
+        <p class="ml-form-error" id="error-vend" role="alert" aria-live="assertive" hidden></p>
       </form>
       <p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p>
     </div>
@@ -1095,107 +1168,107 @@
   <div class="ebooks-header">
     <span class="section-label">📚 Biblioteca completa</span>
     <h2 class="section-title">Escolha seu e-book</h2>
-    <p class="section-sub">Do básico ao avançado, para pessoa física ou MEI — cada livro é objetivo, direto e feito para quem quer resultado.</p>
+    <p class="section-sub">Se a dúvida é por onde começar, vá de Copilot Vol. 1 ou Dashboards Profissionais — os títulos mais procurados. Depois, explore o restante do catálogo conforme a sua necessidade.</p>
   </div>
 
   <div class="ebooks-grid">
-    <div class="ebook-card" id="livro-copilot1">
-      <a href="https://www.amazon.com.br/dp/B0GXSV7RXF" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/copilot-vol1.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel com Copilot — Vol. 1" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+    <div class="ebook-card destaque" id="livro-copilot1"><span class="card-ribbon">Comece por aqui</span>
+      <a href="https://www.amazon.com.br/dp/B0GXSV7RXF" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/copilot-vol1.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel com Copilot — Vol. 1" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Iniciante → Intermediário</div>
         <h3 class="ebook-title">Excel com Copilot — Vol. 1</h3><p class="ebook-result">Peça fórmulas e análises ao Copilot em vez de decorar sintaxe.</p><div class="ebook-rating">★ 5,0 · 2 avaliações na Amazon</div>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem usa Excel e nunca usou IA nele.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Entender o Copilot e criar suas primeiras automações</li><li>Gerar fórmulas com IA</li><li>Obter insights rápidos dos seus dados</li></ul>
         <p class="ebook-esc">Escolha este se você quer começar pela IA, do zero.</p>
-        <a href="https://www.amazon.com.br/dp/B0GXSV7RXF" target="_blank" class="btn-ebook">Ver na Amazon · R$ 12,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GXSV7RXF" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 12,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-copilot2">
-      <a href="https://www.amazon.com.br/dp/B0GX33KDMS" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/copilot-vol2.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel com Copilot — Vol. 2" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GX33KDMS" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/copilot-vol2.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel com Copilot — Vol. 2" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Intermediário</div>
         <h3 class="ebook-title">Excel com Copilot — Vol. 2</h3><p class="ebook-result">Transforme uma planilha cheia de dados em gráficos e conclusões claras.</p><div class="ebook-rating">★ 5,0 · 1 avaliação na Amazon</div>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem já tem dados e precisa analisá-los.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Descobrir padrões e tendências em grandes volumes de dados</li><li>Criar gráficos e dashboards com IA</li><li>Tomar decisões com mais precisão</li></ul>
         <p class="ebook-esc">Escolha este se você já conhece o Copilot e quer análise e visualização.</p>
-        <a href="https://www.amazon.com.br/dp/B0GX33KDMS" target="_blank" class="btn-ebook">Ver na Amazon · R$ 14,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GX33KDMS" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 14,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-copilot3">
-      <a href="https://www.amazon.com.br/dp/B0GZGS7D8S" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/copilot-vol3.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel com Copilot — Vol. 3" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GZGS7D8S" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/copilot-vol3.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel com Copilot — Vol. 3" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Intermediário → Avançado</div>
         <h3 class="ebook-title">Excel com Copilot — Vol. 3</h3><p class="ebook-result">Escreva prompts que fazem o Copilot trabalhar do jeito que você precisa.</p><div class="ebook-rating">★ 5,0 · 1 avaliação na Amazon</div>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem quer ir além do uso básico da IA.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Criar prompts avançados e eficientes</li><li>Automatizar processos complexos</li><li>Construir agentes e assistentes no Excel</li></ul>
         <p class="ebook-esc">Escolha este se você quer dominar a engenharia de prompts no trabalho.</p>
-        <a href="https://www.amazon.com.br/dp/B0GZGS7D8S" target="_blank" class="btn-ebook">Ver na Amazon · R$ 17,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GZGS7D8S" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 17,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
-    <div class="ebook-card" id="livro-dashboards">
-      <a href="https://www.amazon.com.br/dp/B0GX2YBRPC" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/dashboards.jpg?v=2" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Dashboards Profissionais no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+    <div class="ebook-card destaque" id="livro-dashboards"><span class="card-ribbon">Também muito procurado</span>
+      <a href="https://www.amazon.com.br/dp/B0GX2YBRPC" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/dashboards.jpg?v=2" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Dashboards Profissionais no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Iniciante → Intermediário</div>
         <h3 class="ebook-title">Dashboards Profissionais no Excel</h3><p class="ebook-result">Mostre seus números num painel visual, não numa tabela difícil de ler.</p><div class="ebook-rating">★ 5,0 · 2 avaliações na Amazon</div>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem precisa apresentar dados de forma clara.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Montar gráficos, tabelas dinâmicas e filtros interativos</li><li>Definir layout e design profissional</li><li>Criar dashboards de vendas, finanças, estoque e marketing</li></ul>
         <p class="ebook-esc">Escolha este se você quer relatórios visuais que impressionam.</p>
-        <a href="https://www.amazon.com.br/dp/B0GX2YBRPC" target="_blank" class="btn-ebook">Ver na Amazon · R$ 7,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GX2YBRPC" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 7,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-estoque">
-      <a href="https://www.amazon.com.br/dp/B0GWS5BFFV" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/estoque.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Controle de Estoque no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GWS5BFFV" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/estoque.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Controle de Estoque no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Intermediário</div>
         <h3 class="ebook-title">Controle de Estoque no Excel</h3><p class="ebook-result">Saiba na hora quando repor cada produto.</p>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem tem loja, revenda ou vende online.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Cadastrar produtos e registrar entradas e saídas</li><li>Receber alertas automáticos de estoque baixo</li><li>Acompanhar relatórios e indicadores do estoque</li></ul>
         <p class="ebook-esc">Escolha este se você precisa saber na hora quando repor.</p>
-        <a href="https://www.amazon.com.br/dp/B0GWS5BFFV" target="_blank" class="btn-ebook">Ver na Amazon · R$ 7,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GWS5BFFV" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 7,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-financeiro">
-      <a href="https://www.amazon.com.br/dp/B0GX32HX5R" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/financeiro.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Controle Financeiro Pessoal no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GX32HX5R" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/financeiro.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Controle Financeiro Pessoal no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Iniciante</div>
         <h3 class="ebook-title">Controle Financeiro Pessoal no Excel</h3><p class="ebook-result">Veja para onde vai seu dinheiro e monte um plano para quitar dívidas.</p>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem quer organizar o dinheiro de casa.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Controlar gastos mensais e planejar o orçamento</li><li>Organizar dívidas com os métodos bola de neve e avalanche</li><li>Acompanhar tudo em um dashboard financeiro</li></ul>
         <p class="ebook-esc">Escolha este se você quer saber para onde o dinheiro vai e sair das dívidas.</p>
-        <a href="https://www.amazon.com.br/dp/B0GX32HX5R" target="_blank" class="btn-ebook">Ver na Amazon · R$ 8,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GX32HX5R" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 8,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-iniciantes">
-      <a href="https://www.amazon.com.br/dp/B0GTS2GCPN" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/iniciantes.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel para Iniciantes" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GTS2GCPN" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/iniciantes.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel para Iniciantes" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Iniciante</div>
         <h3 class="ebook-title">Excel para Iniciantes</h3><p class="ebook-result">Saia do zero e crie suas primeiras planilhas com segurança.</p>
         <p class="ebook-para"><strong>Para quem é:</strong> Quem nunca usou Excel ou usa com insegurança.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Criar uma planilha do zero</li><li>Usar fórmulas básicas como SOMA, MÉDIA e SE</li><li>Montar gráficos e um controle financeiro simples</li></ul>
         <p class="ebook-esc">Escolha este se você está começando e quer o básico bem explicado.</p>
-        <a href="https://www.amazon.com.br/dp/B0GTS2GCPN" target="_blank" class="btn-ebook">Ver na Amazon · R$ 7,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GTS2GCPN" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 7,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-mei">
-      <a href="https://www.amazon.com.br/dp/B0GX395KN3" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/mei.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel para MEI" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GX395KN3" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/mei.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Excel para MEI" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Iniciante</div>
         <h3 class="ebook-title">Excel para MEI</h3><p class="ebook-result">Descubra quanto o seu negócio realmente lucra.</p>
         <p class="ebook-para"><strong>Para quem é:</strong> Microempreendedores e pequenos negócios.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Controlar vendas, fluxo de caixa e despesas</li><li>Calcular lucro e margem automaticamente</li><li>Acompanhar os indicadores do negócio em um dashboard</li></ul>
         <p class="ebook-esc">Escolha este se você tem um negócio e quer saber o lucro real.</p>
-        <a href="https://www.amazon.com.br/dp/B0GX395KN3" target="_blank" class="btn-ebook">Ver na Amazon · R$ 10,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <a href="https://www.amazon.com.br/dp/B0GX395KN3" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 10,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
     <div class="ebook-card" id="livro-vendas">
-      <a href="https://www.amazon.com.br/dp/B0GX316LL5" target="_blank" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/vendas.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Controle de Vendas no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
+      <a href="https://www.amazon.com.br/dp/B0GX316LL5" target="_blank" rel="noopener" class="ebook-cover-link"><div class="ebook-cover"><img src="imagens/vendas.jpg" width="600" height="900" loading="lazy" style="height:auto" alt="Capa: Controle de Vendas no Excel" class="ebook-cover-img"><div class="ebook-badges"><span class="badge-amazon-ku">Amazon</span><span class="badge-ku">📖 Kindle Unlimited</span></div></div></a>
       <div class="ebook-body">
         <div class="ebook-nivel">Nível: Iniciante → Intermediário</div>
-        <h3 class="ebook-title">Controle de Vendas no Excel</h3><p class="ebook-result">Acompanhe metas e comissões sem conta de cabeça e sem erro.</p>
+        <h3 class="ebook-title">Controle de Vendas no Excel</h3><p class="ebook-result">Acompanhe metas e comissões com menos conta de cabeça.</p>
         <p class="ebook-para"><strong>Para quem é:</strong> Vendedores e gestores de equipes comissionadas.</p>
         <p class="ebook-para"><strong>Você vai aprender a:</strong></p><ul class="ebook-res"><li>Registrar vendas e acompanhar metas mensais</li><li>Calcular comissões automaticamente</li><li>Montar ranking de vendedores e dashboard de vendas</li></ul>
-        <p class="ebook-esc">Escolha este se você precisa controlar metas e comissões sem erro.</p>
-        <a href="https://www.amazon.com.br/dp/B0GX316LL5" target="_blank" class="btn-ebook">Ver na Amazon · R$ 8,90</a><p class="ebook-ku">📖 Grátis no Kindle Unlimited · amostra grátis na página da Amazon</p>
+        <p class="ebook-esc">Escolha este se você precisa controlar metas e comissões com mais organização.</p>
+        <a href="https://www.amazon.com.br/dp/B0GX316LL5" target="_blank" rel="noopener" class="btn-ebook">Ver na Amazon · R$ 8,90</a><p class="ebook-ku">📖 Grátis para assinantes do Kindle Unlimited · amostra grátis na página da Amazon</p>
       </div>
     </div>
   </div>
@@ -1203,42 +1276,56 @@
 
 <!-- AUTOR -->
 <div class="autor-wrapper" id="autor">
-  <div class="autor" style="max-width:860px; margin:0 auto; display:grid; grid-template-columns: auto 1fr; gap:50px; align-items:center;">
-    <div class="autor-avatar">👨‍💼</div>
+  <div class="autor">
+    <img class="autor-foto" src="imagens/autor-luiz.jpg" width="800" height="1000" loading="lazy" alt="Luiz Paulo Gonçalves do Nascimento, autor dos e-books do Planilha Certa">
     <div class="autor-content">
-      <span class="section-label">Quem escreve</span>
+      <span class="section-label">Conheça o autor</span>
       <h2>Luiz Paulo Gonçalves do Nascimento</h2>
-      <p>Apaixonado por Excel e por transformar planilhas em ferramentas que realmente funcionam no dia a dia das pessoas. Criei a <strong>Planilha Certa</strong> para levar conteúdo prático, sem enrolação, para quem quer organizar sua vida pessoal, profissional ou seu negócio usando o que já tem no computador. Todos os e-books são baseados em situações reais e escritos em português simples.</p>
+      <p>Sou o autor dos e-books do Planilha Certa. Crio guias práticos de Excel para quem quer sair da teoria e resolver problemas reais: organizar dados, montar dashboards, controlar vendas e estoque e usar o Copilot com mais confiança.</p>
+      <p>Meus títulos mais procurados são a trilogia <strong>Excel com Copilot</strong> e <strong>Dashboards Profissionais</strong>. A proposta de cada livro é direta: explicar o passo a passo em português claro, com exemplos aplicáveis à rotina de quem trabalha, vende ou administra o próprio negócio.</p>
+      <p>Sem promessa milagrosa e sem linguagem complicada: Excel prático, um problema de cada vez.</p>
+      <div class="autor-selos" aria-label="Proposta editorial do autor">
+        <div class="autor-selo"><strong>Passo a passo</strong><span>explicação direta, sem enrolação e sem pular etapas</span></div>
+        <div class="autor-selo"><strong>Português claro</strong><span>explicações diretas, sem linguagem complicada</span></div>
+        <div class="autor-selo"><strong>Uso real</strong><span>exemplos ligados ao trabalho, às vendas e à rotina</span></div>
+      </div>
     </div>
   </div>
 </div>
 
 <!-- FAQ -->
-<section class="faq">
+<section class="faq" id="faq">
   <div style="text-align:center; margin-bottom:40px;">
     <span class="section-label">Dúvidas</span>
     <h2 class="section-title">Perguntas frequentes</h2>
   </div>
-
   <div class="faq-item">
-    <div class="faq-question" onclick="toggleFaq(this)">Preciso ter experiência em Excel para usar os e-books?</div>
-    <div class="faq-answer">Não! Os e-books de nível iniciante foram escritos pensando em quem nunca abriu o Excel antes. Você aprenderá do zero, com explicações simples e exemplos práticos.</div>
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-1" id="faq-pergunta-1" onclick="toggleFaq(this)">Preciso pagar para usar o Copilot no Excel?</button></h3>
+    <div class="faq-answer" id="faq-resposta-1" role="region" aria-labelledby="faq-pergunta-1">Sim, em geral o Copilot no Excel faz parte de planos pagos do Microsoft 365 com Copilot. A trilogia ensina a usar o recurso; se você ainda não tem essa assinatura, confirme a disponibilidade na sua conta antes de comprar ou comece pelos títulos de Excel tradicional e dashboards.</div>
   </div>
   <div class="faq-item">
-    <div class="faq-question" onclick="toggleFaq(this)">As planilhas gratuitas já vêm prontas para usar?</div>
-    <div class="faq-answer">Sim! As planilhas são entregues já configuradas, com fórmulas e formatação prontas. Você só precisa inserir seus dados e elas já calculam tudo automaticamente.</div>
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-3" id="faq-pergunta-3" onclick="toggleFaq(this)">Como funciona no Kindle Unlimited?</button></h3>
+    <div class="faq-answer" id="faq-resposta-3" role="region" aria-labelledby="faq-pergunta-3">Os e-books estão disponíveis para compra na Amazon e para leitura no Kindle Unlimited, conforme a disponibilidade exibida na página de cada título. Você pode ler no app Kindle em celular, tablet ou computador, ou em um dispositivo Kindle. A amostra gratuita, quando exibida pela Amazon, ajuda a conhecer o conteúdo antes de decidir.</div>
   </div>
   <div class="faq-item">
-    <div class="faq-question" onclick="toggleFaq(this)">Em qual formato os e-books são entregues?</div>
-    <div class="faq-answer">Os e-books são entregues no formato Kindle, podendo ser lidos gratuitamente no app da Amazon em celular, tablet, computador ou dispositivos Kindle. Se você é assinante do Kindle Unlimited, pode ler todos os títulos sem custo adicional.</div>
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-4" id="faq-pergunta-4" onclick="toggleFaq(this)">E se eu não gostar do e-book?</button></h3>
+    <div class="faq-answer" id="faq-resposta-4" role="region" aria-labelledby="faq-pergunta-4">A compra e a leitura acontecem pela Amazon. Se precisar devolver um e-book, solicite pela sua conta na Amazon e siga as condições e prazos exibidos por ela no momento da solicitação. Como as regras podem mudar, confira sempre a informação atual na loja.</div>
   </div>
   <div class="faq-item">
-    <div class="faq-question" onclick="toggleFaq(this)">Posso usar as planilhas no Excel do celular?</div>
-    <div class="faq-answer">Sim! As planilhas são compatíveis com o Excel do computador e com o Microsoft Excel para Android e iOS. Para uso básico, o app gratuito do celular já é suficiente.</div>
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-5" id="faq-pergunta-5" onclick="toggleFaq(this)">Funciona no celular, no Excel online e no Google Planilhas?</button></h3>
+    <div class="faq-answer" id="faq-resposta-5" role="region" aria-labelledby="faq-pergunta-5">Os livros foram pensados para o Excel, e a experiência mais completa costuma ser no computador. No celular e no Excel online, tarefas básicas tendem a funcionar, mas recursos, telas e atalhos podem variar. No Google Planilhas, fórmulas simples podem ser adaptadas, porém nem tudo é idêntico — especialmente recursos do Copilot e funções específicas do Excel. Não assuma compatibilidade total sem testar o seu caso.</div>
   </div>
   <div class="faq-item">
-    <div class="faq-question" onclick="toggleFaq(this)">Todos os títulos já estão disponíveis?</div>
-    <div class="faq-answer">Sim! Todos os 9 e-books já estão publicados e disponíveis para compra na Amazon. Você pode adquirir qualquer título agora mesmo — e se for assinante do Kindle Unlimited, pode ler todos gratuitamente dentro da assinatura.</div>
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-6" id="faq-pergunta-6" onclick="toggleFaq(this)">Preciso ter experiência em Excel para usar os e-books?</button></h3>
+    <div class="faq-answer" id="faq-resposta-6" role="region" aria-labelledby="faq-pergunta-6">Não para os títulos de nível iniciante. Eles foram escritos para quem está começando, com explicações simples e exemplos práticos. Para Copilot Vol. 2 e Vol. 3, a leitura rende mais se você já usa Excel e conhece o básico do Copilot.</div>
+  </div>
+  <div class="faq-item">
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-7" id="faq-pergunta-7" onclick="toggleFaq(this)">As planilhas gratuitas já vêm prontas para usar?</button></h3>
+    <div class="faq-answer" id="faq-resposta-7" role="region" aria-labelledby="faq-pergunta-7">Sim. As planilhas gratuitas de controle financeiro mensal e de controle de vendas são entregues por e-mail já configuradas. Você insere os seus dados e usa as fórmulas e a formatação preparadas nelas.</div>
+  </div>
+  <div class="faq-item">
+    <h3 style="font-size:1rem;"><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-resposta-8" id="faq-pergunta-8" onclick="toggleFaq(this)">Todos os títulos já estão disponíveis?</button></h3>
+    <div class="faq-answer" id="faq-resposta-8" role="region" aria-labelledby="faq-pergunta-8">Sim. Os 9 e-books do catálogo estão publicados na Amazon. Confira preço, amostra e disponibilidade no Kindle Unlimited na página de cada título antes de comprar.</div>
   </div>
 </section>
 
@@ -1254,9 +1341,9 @@
 
 <!-- CTA FINAL -->
 <section class="cta-final">
-  <h2>Comece agora, é grátis</h2>
-  <p>Baixe uma das planilhas gratuitas, experimente na prática e veja como o Excel pode simplificar sua vida ou seu negócio.</p>
-  <a href="#gratuito" class="btn-primary">📥 Quero Minha Planilha Grátis</a>
+  <h2>Comece pelo que mais ajuda você</h2>
+  <p>Quer usar IA no Excel? Comece pelo Copilot Vol. 1. Prefere experimentar sem pagar? Baixe uma planilha gratuita e veja o Planilha Certa na prática.</p>
+  <a href="#livro-copilot1" class="btn-primary">Ver o Copilot Vol. 1</a> <a href="#gratuito" class="btn-secondary">Baixar planilha grátis</a>
 </section>
 
 <!-- FOOTER -->
@@ -1272,8 +1359,11 @@
   /* ── Abrir/fechar modais ── */
   function abrirModal(tipo) {
     track('abrir_planilha',{planilha:tipo});
-    document.getElementById('modal-' + tipo).classList.add('open');
+    var modal = document.getElementById('modal-' + tipo);
+    modal.classList.add('open');
     document.body.style.overflow = 'hidden';
+    var campo = modal.querySelector('input[type="email"]');
+    if (campo) campo.focus();
   }
   function fecharModal(tipo) {
     document.getElementById('modal-' + tipo).classList.remove('open');
@@ -1303,14 +1393,19 @@
 
   function enviarML(e, tipo) {
     e.preventDefault();
-    var emailEl  = document.getElementById('email-' + (tipo === 'financeiro' ? 'fin' : 'vend'));
-    var btnEl    = document.getElementById('btn-'   + (tipo === 'financeiro' ? 'fin' : 'vend'));
-    var wrapEl   = document.getElementById('form-'  + (tipo === 'financeiro' ? 'fin' : 'vend') + '-wrap');
-    var succEl   = document.getElementById('success-' + (tipo === 'financeiro' ? 'fin' : 'vend'));
+    var sufixo = (tipo === 'financeiro' ? 'fin' : 'vend');
+    var emailEl  = document.getElementById('email-' + sufixo);
+    var btnEl    = document.getElementById('btn-' + sufixo);
+    var wrapEl   = document.getElementById('form-' + sufixo + '-wrap');
+    var succEl   = document.getElementById('success-' + sufixo);
+    var errorEl  = document.getElementById('error-' + sufixo);
     var email    = emailEl.value.trim();
+    var textoOriginal = btnEl.textContent;
 
     if (!email) return;
 
+    errorEl.textContent = '';
+    errorEl.hidden = true;
     btnEl.textContent = 'Enviando…';
     btnEl.disabled = true;
 
@@ -1324,27 +1419,72 @@
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: body.toString()
     })
-    .then(function(r) { return r.json(); })
+    .then(function(r) {
+      if (!r.ok) throw new Error('resposta nao ok');
+      return r.json();
+    })
     .then(function(data) {
+      if (!data || data.success !== true) throw new Error('cadastro nao confirmado');
       wrapEl.style.display = 'none';
-      succEl.style.display = 'block'; track('cadastro_planilha',{planilha:tipo});
+      succEl.style.display = 'block';
+      track('cadastro_planilha',{planilha:tipo});
     })
     .catch(function() {
-      /* mesmo com erro de CORS o MailerLite registra — mostra sucesso */
-      wrapEl.style.display = 'none';
-      succEl.style.display = 'block'; track('cadastro_planilha',{planilha:tipo});
+      btnEl.disabled = false;
+      btnEl.textContent = textoOriginal;
+      errorEl.textContent = 'Não foi possível concluir o cadastro agora. Confira seu e-mail e tente novamente em alguns instantes.';
+      errorEl.hidden = false;
     });
   }
 
   /* ── FAQ ── */
   function toggleFaq(el) {
-    el.parentElement.classList.toggle('open');
+    var item = el.closest('.faq-item');
+    var aberto = item.classList.toggle('open');
+    el.setAttribute('aria-expanded', aberto ? 'true' : 'false');
   }
+
+
+  /* ── Menu mobile ── */
+  (function() {
+    var nav = document.querySelector('nav');
+    var toggle = document.querySelector('.nav-toggle');
+    if (!nav || !toggle) return;
+    function fecharMenu() {
+      nav.classList.remove('menu-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Abrir menu de navegação');
+    }
+    toggle.addEventListener('click', function() {
+      var aberto = nav.classList.toggle('menu-open');
+      toggle.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      toggle.setAttribute('aria-label', aberto ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+    });
+    nav.querySelectorAll('#nav-menu a').forEach(function(a) {
+      a.addEventListener('click', fecharMenu);
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && nav.classList.contains('menu-open')) {
+        fecharMenu();
+        toggle.focus();
+      }
+    });
+  })();
+
+  function destacarLivro(id) {
+    document.querySelectorAll('.ebook-card.destino-guia').forEach(function(card) {
+      card.classList.remove('destino-guia');
+    });
+    var alvo = document.getElementById(id);
+    if (alvo) alvo.classList.add('destino-guia');
+  }
+  if (location.hash.indexOf('#livro-') === 0) destacarLivro(location.hash.slice(1));
 
   /* ── Scroll suave ── */
   document.querySelectorAll('a[href^="#"]').forEach(function(a) {
     a.addEventListener('click', function(e) {
       var href = this.getAttribute('href');
+      if (!href || href === '#') return;
       /* Se o href é apenas "#gratuito" e existe botão de modal, abre modal financeiro */
       if (href === '#gratuito') {
         e.preventDefault();
@@ -1355,6 +1495,10 @@
       var target = document.querySelector(href);
       if (target) {
         e.preventDefault();
+        if (href.indexOf('#livro-') === 0) {
+          history.pushState(null, '', href);
+          destacarLivro(href.slice(1));
+        }
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
