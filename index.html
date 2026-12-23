@@ -395,8 +395,8 @@
 
   .btn-isca {
     display: block;
-    background: var(--verde-escuro);
-    color: #fff;
+    background: var(--amarelo);
+    color: var(--verde-escuro);
     padding: 13px 20px;
     border-radius: 8px;
     font-weight: 700;
@@ -1088,25 +1088,28 @@
       <h3>15 prompts prontos para o Copilot</h3>
       <p>Planilha com prompts prontos para usar o Copilot no Excel e uma mini base de prática para testar na hora.</p>
       <ul class="isca-items"><li>15 prompts por tarefa</li><li>Mini base de prática</li><li>Resultado esperado de cada prompt</li></ul>
-      <div class="ml-embedded" data-form="6bz4gi"></div>
+      <a href="#" class="btn-isca" onclick="abrirModal('copilot'); return false;">📥 Baixar os prompts grátis</a>
     </div>
     <div class="isca-card">
       <div class="isca-icon">📊</div>
       <h3>Modelo de dashboard de vendas</h3>
       <p>Modelo editável com indicadores, gráficos e meta ajustável. Troque os dados de exemplo pelos seus.</p>
       <ul class="isca-items"><li>6 indicadores automáticos</li><li>Gráficos prontos</li><li>Meta de receita ajustável</li></ul>
-      <div class="ml-embedded" data-form="AgPF3M"></div>
+      <a href="#" class="btn-isca" onclick="abrirModal('dashboard'); return false;">📥 Baixar o modelo grátis</a>
     </div>
     <div class="isca-card">
       <div class="isca-icon">💰</div>
       <h3>2 planilhas gratuitas de controle</h3>
       <p>Controle financeiro mensal e controle de vendas, prontos para usar no dia a dia.</p>
       <ul class="isca-items"><li>Receitas, despesas e saldo</li><li>Vendas, metas e comissões</li><li>Sem fórmulas manuais</li></ul>
-      <div class="ml-embedded" data-form="Ho00yx"></div>
+      <a href="#" class="btn-isca" onclick="abrirModal('controle'); return false;">📥 Baixar as planilhas grátis</a>
     </div>
   </div>
 </section>
 
+<div class="ml-modal-overlay" id="modal-copilot" role="dialog" aria-modal="true" aria-label="15 prompts prontos para o Copilot"><div class="ml-modal-box"><button type="button" class="ml-modal-close" aria-label="Fechar" onclick="fecharModal('copilot')">✕</button><div class="ml-modal-header"><h3>15 prompts prontos para o Copilot</h3><p>Digite seu e-mail e receba o material agora mesmo.</p></div><div class="ml-embedded" data-form="6bz4gi"></div><p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p></div></div>
+<div class="ml-modal-overlay" id="modal-dashboard" role="dialog" aria-modal="true" aria-label="Modelo de dashboard de vendas"><div class="ml-modal-box"><button type="button" class="ml-modal-close" aria-label="Fechar" onclick="fecharModal('dashboard')">✕</button><div class="ml-modal-header"><h3>Modelo de dashboard de vendas</h3><p>Digite seu e-mail e receba o material agora mesmo.</p></div><div class="ml-embedded" data-form="AgPF3M"></div><p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p></div></div>
+<div class="ml-modal-overlay" id="modal-controle" role="dialog" aria-modal="true" aria-label="2 planilhas gratuitas de controle"><div class="ml-modal-box"><button type="button" class="ml-modal-close" aria-label="Fechar" onclick="fecharModal('controle')">✕</button><div class="ml-modal-header"><h3>2 planilhas gratuitas de controle</h3><p>Digite seu e-mail e receba o material agora mesmo.</p></div><div class="ml-embedded" data-form="Ho00yx"></div><p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p></div></div>
 <!-- E-BOOKS -->
 <section class="guia" id="guia"><span class="section-label">🧭 Não sabe por onde começar?</span><h2 class="section-title">Qual livro escolher?</h2><div class="guia-grid"><a href="#livro-iniciantes" class="guia-item"><span>Estou começando no Excel</span><b>→</b></a><a href="#livro-copilot1" class="guia-item"><span>Quero usar IA no Excel</span><b>→</b></a><a href="#livro-mei" class="guia-item"><span>Tenho um negócio (MEI)</span><b>→</b></a><a href="#livro-estoque" class="guia-item"><span>Tenho loja ou estoque</span><b>→</b></a><a href="#livro-financeiro" class="guia-item"><span>Quero organizar minhas finanças</span><b>→</b></a><a href="#livro-dashboards" class="guia-item"><span>Preciso apresentar dados</span><b>→</b></a><a href="#livro-vendas" class="guia-item"><span>Controlo metas e comissões</span><b>→</b></a></div></section>
 
@@ -1334,8 +1337,7 @@
   /* Fechar com ESC */
   document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
-      fecharModal('financeiro');
-      fecharModal('vendas');
+      ['copilot','dashboard','controle'].forEach(fecharModal);
     }
   });
 
