@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /arquivos-complementares/
+
+Sitemap: https://nascimento-design.github.io/planilhacerta/sitemap.xml
