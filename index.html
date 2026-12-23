@@ -982,6 +982,15 @@
     .ebook-cover{height:auto;aspect-ratio:4/5}
   }
 </style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2280929');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 
@@ -1068,98 +1077,31 @@
 <section class="isca" id="gratuito">
   <span class="section-label">🎁 Para experimentar</span>
   <h2 class="section-title">Baixe uma planilha gratuita</h2>
-  <p class="section-sub">Duas planilhas prontas para usar: controle financeiro mensal e controle de vendas. Elas são o ponto de partida gratuito; os e-books aprofundam cada tema e apresentam outros caminhos, como Copilot e dashboards.</p>
-
+  <p class="section-sub">Três materiais prontos para usar, sem custo. Deixe seu e-mail no material que quiser e receba o link de download. Sem spam, cancele quando quiser.</p>
   <div class="isca-cards">
-    <!-- Card 1 -->
+    <div class="isca-card">
+      <div class="isca-icon">🤖</div>
+      <h3>15 prompts prontos para o Copilot</h3>
+      <p>Planilha com prompts prontos para usar o Copilot no Excel e uma mini base de prática para testar na hora.</p>
+      <ul class="isca-items"><li>15 prompts por tarefa</li><li>Mini base de prática</li><li>Resultado esperado de cada prompt</li></ul>
+      <div class="ml-embedded" data-form="6bz4gi"></div>
+    </div>
+    <div class="isca-card">
+      <div class="isca-icon">📊</div>
+      <h3>Modelo de dashboard de vendas</h3>
+      <p>Modelo editável com indicadores, gráficos e meta ajustável. Troque os dados de exemplo pelos seus.</p>
+      <ul class="isca-items"><li>6 indicadores automáticos</li><li>Gráficos prontos</li><li>Meta de receita ajustável</li></ul>
+      <div class="ml-embedded" data-form="AgPF3M"></div>
+    </div>
     <div class="isca-card">
       <div class="isca-icon">💰</div>
-      <h3>Controle Financeiro Mensal</h3>
-      <p>Planilha simples e funcional para registrar receitas, despesas e visualizar quanto sobra no mês.</p>
-      <ul class="isca-items">
-        <li>Registro de receitas e gastos</li>
-        <li>Saldo automático por categoria</li>
-        <li>Fácil de usar — sem fórmulas manuais</li>
-        <li>Ideal para quem está começando</li>
-      </ul>
-      <a href="#" class="btn-isca" onclick="abrirModal('financeiro'); return false;">📥 Baixar Grátis</a>
-    </div>
-
-    <!-- Card 2 -->
-    <div class="isca-card">
-      <div class="isca-icon">📈</div>
-      <h3>Controle de Vendas</h3>
-      <p>Planilha para registrar vendas diárias, acompanhar metas e calcular comissões de forma automática.</p>
-      <ul class="isca-items">
-        <li>Registro de vendas por dia/produto</li>
-        <li>Cálculo automático de comissões</li>
-        <li>Acompanhamento de metas mensais</li>
-        <li>Ideal para vendedores e MEI</li>
-      </ul>
-      <a href="#" class="btn-isca" onclick="abrirModal('vendas'); return false;">📥 Baixar Grátis</a>
+      <h3>2 planilhas gratuitas de controle</h3>
+      <p>Controle financeiro mensal e controle de vendas, prontos para usar no dia a dia.</p>
+      <ul class="isca-items"><li>Receitas, despesas e saldo</li><li>Vendas, metas e comissões</li><li>Sem fórmulas manuais</li></ul>
+      <div class="ml-embedded" data-form="Ho00yx"></div>
     </div>
   </div>
 </section>
-
-<!-- MODAL FINANCEIRO -->
-<div class="ml-modal-overlay" id="modal-financeiro" role="dialog" aria-modal="true" aria-labelledby="modal-financeiro-titulo">
-  <div class="ml-modal-box">
-    <button type="button" class="ml-modal-close" aria-label="Fechar janela da planilha de controle financeiro" onclick="fecharModal('financeiro')">✕</button>
-    <div class="ml-modal-header">
-      <span class="modal-emoji" style="font-size:2rem;">💰</span>
-      <h3 id="modal-financeiro-titulo">Controle Financeiro Grátis</h3>
-      <p>Digite seu e-mail e receba a planilha agora mesmo.</p>
-    </div>
-    <div id="form-fin-wrap">
-      <form id="form-fin" onsubmit="enviarML(event,'financeiro')">
-        <label class="sr-only" for="email-fin">Seu e-mail para receber a planilha de controle financeiro</label>
-        <input type="email" id="email-fin" name="email" autocomplete="email" placeholder="Seu melhor e-mail" required
-          style="width:100%;padding:13px 16px;border:2px solid #ddd;border-radius:8px;font-size:0.95rem;margin-bottom:12px;box-sizing:border-box;font-family:'Lato',sans-serif;transition:border-color 0.2s;">
-        <button type="submit" id="btn-fin"
-          style="width:100%;background:#0d3d2b;color:#fff;padding:14px;border:none;border-radius:8px;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:900;cursor:pointer;letter-spacing:0.5px;transition:background 0.2s;">
-          QUERO MINHA PLANILHA GRÁTIS →
-        </button>
-        <p class="ml-form-error" id="error-fin" role="alert" aria-live="assertive" hidden></p>
-      </form>
-      <p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p>
-    </div>
-    <div id="success-fin" style="display:none;text-align:center;padding:24px 0;">
-      <p style="font-size:2.5rem;margin-bottom:8px;">✅</p>
-      <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;color:#0d3d2b;text-transform:uppercase;margin-bottom:8px;">Enviado!</h4>
-      <p style="font-size:0.9rem;color:#666;line-height:1.6;">Verifique sua caixa de entrada — e o spam, só por garantia!</p>
-    </div>
-  </div>
-</div>
-
-<!-- MODAL VENDAS -->
-<div class="ml-modal-overlay" id="modal-vendas" role="dialog" aria-modal="true" aria-labelledby="modal-vendas-titulo">
-  <div class="ml-modal-box">
-    <button type="button" class="ml-modal-close" aria-label="Fechar janela da planilha de controle de vendas" onclick="fecharModal('vendas')">✕</button>
-    <div class="ml-modal-header">
-      <span class="modal-emoji" style="font-size:2rem;">📈</span>
-      <h3 id="modal-vendas-titulo">Controle de Vendas Grátis</h3>
-      <p>Digite seu e-mail e receba a planilha agora mesmo.</p>
-    </div>
-    <div id="form-vend-wrap">
-      <form id="form-vend" onsubmit="enviarML(event,'vendas')">
-        <label class="sr-only" for="email-vend">Seu e-mail para receber a planilha de controle de vendas</label>
-        <input type="email" id="email-vend" name="email" autocomplete="email" placeholder="Seu melhor e-mail" required
-          style="width:100%;padding:13px 16px;border:2px solid #ddd;border-radius:8px;font-size:0.95rem;margin-bottom:12px;box-sizing:border-box;font-family:'Lato',sans-serif;transition:border-color 0.2s;">
-        <button type="submit" id="btn-vend"
-          style="width:100%;background:#0d3d2b;color:#fff;padding:14px;border:none;border-radius:8px;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:900;cursor:pointer;letter-spacing:0.5px;transition:background 0.2s;">
-          QUERO MINHA PLANILHA GRÁTIS →
-        </button>
-        <p class="ml-form-error" id="error-vend" role="alert" aria-live="assertive" hidden></p>
-      </form>
-      <p style="font-size:0.73rem;color:#bbb;text-align:center;margin-top:10px;">🔒 Sem spam. Cancele quando quiser.</p>
-    </div>
-    <div id="success-vend" style="display:none;text-align:center;padding:24px 0;">
-      <p style="font-size:2.5rem;margin-bottom:8px;">✅</p>
-      <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;color:#0d3d2b;text-transform:uppercase;margin-bottom:8px;">Enviado!</h4>
-      <p style="font-size:0.9rem;color:#666;line-height:1.6;">Verifique sua caixa de entrada — e o spam, só por garantia!</p>
-    </div>
-  </div>
-</div>
 
 <!-- E-BOOKS -->
 <section class="guia" id="guia"><span class="section-label">🧭 Não sabe por onde começar?</span><h2 class="section-title">Qual livro escolher?</h2><div class="guia-grid"><a href="#livro-iniciantes" class="guia-item"><span>Estou começando no Excel</span><b>→</b></a><a href="#livro-copilot1" class="guia-item"><span>Quero usar IA no Excel</span><b>→</b></a><a href="#livro-mei" class="guia-item"><span>Tenho um negócio (MEI)</span><b>→</b></a><a href="#livro-estoque" class="guia-item"><span>Tenho loja ou estoque</span><b>→</b></a><a href="#livro-financeiro" class="guia-item"><span>Quero organizar minhas finanças</span><b>→</b></a><a href="#livro-dashboards" class="guia-item"><span>Preciso apresentar dados</span><b>→</b></a><a href="#livro-vendas" class="guia-item"><span>Controlo metas e comissões</span><b>→</b></a></div></section>
